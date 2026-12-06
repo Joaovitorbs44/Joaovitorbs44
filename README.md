@@ -5,11 +5,7 @@
 
 <sub>ADS @ UniFil · Paraná, Brasil</sub>
 
-Desenvolvo aplicações web e interfaces digitais, unindo
-tecnologia, design e funcionalidade.
-
-Atualmente, curso Análise e Desenvolvimento de Sistemas
-e desenvolvo projetos independentes através da **JVBS.Studio**.
+Desenvolvo aplicações web e interfaces digitais, unindo tecnologia, design e funcionalidade. Atualmente, curso Análise e Desenvolvimento de Sistemas e desenvolvo projetos independentes através da **JVBS.Studio**.
 
 ## Tecnologias
 
