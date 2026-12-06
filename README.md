@@ -23,6 +23,7 @@ Acadêmico de Análise e Desenvolvimento de Sistemas na UniFil e criador da **JV
 </p>
 
 <br>
+
 ### Selected Projects
 
 **JVBS.Studio** Desenvolvimento web, design e experiências digitais.
