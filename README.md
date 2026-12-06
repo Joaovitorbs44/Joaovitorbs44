@@ -1,90 +1,163 @@
 
-<!-- HEADER -->
-
-# João Vitor Barbosa Souza
-
-`Web Developer` · `UI/UX Design` · `ADS @ UniFil`
-
-Desenvolvimento de aplicações web e interfaces digitais com foco em
-usabilidade, desempenho e experiência do usuário.
-
----
-
-### 01 / About me
-
-```typescript
-const developer = {
-  name: "João Vitor Barbosa Souza",
-  location: "Paraná, Brasil",
-  education: "Análise e Desenvolvimento de Sistemas",
-  university: "UniFil",
-  focus: ["Web Development", "UI/UX Design"],
-  studio: "JVBS.Studio",
-  available: true
-};
-```
-
-Acadêmico de Análise e Desenvolvimento de Sistemas, com foco em
-desenvolvimento web e criação de soluções digitais.
-
-Atualmente, desenvolvo projetos independentes através da JVBS.Studio,
-conciliando tecnologia, design e funcionalidade.
-
-### 02 / Tech stack
-
-**Front-end**
+<h1>João Vitor Barbosa Souza</h1>
 
 <p>
-  <img src="https://cdn.simpleicons.org/html5" height="24" alt="HTML5" />&nbsp;
-  <img src="https://cdn.simpleicons.org/css" height="24" alt="CSS3" />&nbsp;
-  <img src="https://cdn.simpleicons.org/javascript" height="24" alt="JavaScript" />&nbsp;
-  <img src="https://cdn.simpleicons.org/typescript" height="24" alt="TypeScript" />&nbsp;
-  <img src="https://cdn.simpleicons.org/react" height="24" alt="React" />&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss" height="24" alt="Tailwind CSS" />&nbsp;
-  <img src="https://cdn.simpleicons.org/vite" height="24" alt="Vite" />
+  <strong>Web Developer & UI/UX Designer</strong>
 </p>
-
-**Back-end & Database**
 
 <p>
-  <img src="https://cdn.simpleicons.org/php" height="24" alt="PHP" />&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql" height="24" alt="MySQL" />&nbsp;
-  <img src="https://cdn.simpleicons.org/supabase" height="24" alt="Supabase" />
+  Design, tecnologia e experiências digitais.
 </p>
-
-**Design & Tools**
 
 <p>
-  <img src="https://cdn.simpleicons.org/figma" height="24" alt="Figma" />&nbsp;
-  <img src="https://cdn.simpleicons.org/git" height="24" alt="Git" />&nbsp;
-  <img src="https://cdn.simpleicons.org/github/888888" height="24" alt="GitHub" />&nbsp;
-  <img src="https://cdn.simpleicons.org/vercel/888888" height="24" alt="Vercel" />
+  <a href="https://www.linkedin.com/in/joaovitorbsouza/">
+    <img src="https://img.shields.io/badge/LinkedIn-7C8D73?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_work-7C8D73?style=flat-square" />
 </p>
 
-### 03 / Selected projects
+<br>
 
-| Project | Description |
-| :--- | :--- |
-| **JVBS.Studio** | Desenvolvimento web e experiências digitais. |
-| **IPAC** | Website institucional voltado à psicologia. |
-| **Service Management** | Gestão de ordens de serviço, estoque e ferramentas. |
-| **Financial Dashboard** | Gestão e acompanhamento financeiro. |
+<table width="100%">
+  <tr>
+    <td width="60%" valign="top">
+      <h3>01 / Sobre mim</h3>
+      <p>
+        Desenvolvedor web em formação, com foco na criação
+        de aplicações modernas, interfaces intuitivas e
+        experiências digitais.
+      </p>
+      <p>
+        Acredito na união entre design, tecnologia
+        e funcionalidade.
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <h3>02 / Formação</h3>
+      <strong>Análise e Desenvolvimento de Sistemas</strong>
+      <p>UniFil — Paraná, Brasil</p>
+      <code>Graduando</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>03 / Tech stack</h3>
+      <p><strong>Front-end</strong></p>
+      <p>
+        <img src="https://cdn.simpleicons.org/html5" height="28" alt="HTML" />&nbsp;
+        <img src="https://cdn.simpleicons.org/css" height="28" alt="CSS" />&nbsp;
+        <img src="https://cdn.simpleicons.org/javascript" height="28" alt="JavaScript" />&nbsp;
+        <img src="https://cdn.simpleicons.org/typescript" height="28" alt="TypeScript" />&nbsp;
+        <img src="https://cdn.simpleicons.org/react" height="28" alt="React" />&nbsp;
+        <img src="https://cdn.simpleicons.org/tailwindcss" height="28" alt="Tailwind CSS" />&nbsp;
+        <img src="https://cdn.simpleicons.org/vite" height="28" alt="Vite" />
+      </p>
+      <p><strong>Back-end & Database</strong></p>
+      <p>
+        <img src="https://cdn.simpleicons.org/php" height="28" alt="PHP" />&nbsp;
+        <img src="https://cdn.simpleicons.org/mysql" height="28" alt="MySQL" />&nbsp;
+        <img src="https://cdn.simpleicons.org/supabase" height="28" alt="Supabase" />
+      </p>
+      <p><strong>Design & Tools</strong></p>
+      <p>
+        <img src="https://cdn.simpleicons.org/figma" height="28" alt="Figma" />&nbsp;
+        <img src="https://cdn.simpleicons.org/git" height="28" alt="Git" />&nbsp;
+        <img src="https://cdn.simpleicons.org/github/888888" height="28" alt="GitHub" />&nbsp;
+        <img src="https://cdn.simpleicons.org/vercel/888888" height="28" alt="Vercel" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <sub>INDEPENDENT STUDIO</sub>
+      <h2>JVBS.Studio</h2>
+      <p>
+        Desenvolvimento web, identidade visual,
+        design de interfaces e experiências digitais.
+      </p>
+      <p><em>Design com propósito.</em></p>
+    </td>
+  </tr>
+</table>
 
-### 04 / Currently
+<br>
 
-```text
-> Studying     Análise e Desenvolvimento de Sistemas
-> Building     Aplicações web e projetos independentes
-> Learning     Desenvolvimento Full Stack e UI/UX
-> Status       Open to work
-```
+<h3>04 / Selected projects</h3>
 
-### 05 / Connect
+<table width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <sub>01 — WEBSITE INSTITUCIONAL</sub>
+      <h3>IPAC</h3>
+      <p>
+        Plataforma institucional voltada à psicologia,
+        com foco em acessibilidade e experiência do usuário.
+      </p>
+      <code>Web Development</code>
+      <code>UI Design</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>02 — WEB APPLICATION</sub>
+      <h3>Service Management</h3>
+      <p>
+        Sistema de gestão de ordens de serviço,
+        chamados, estoque e ferramentas.
+      </p>
+      <code>Web Development</code>
+    </td>
+    <td width="50%" valign="top">
+      <sub>03 — WEB APPLICATION</sub>
+      <h3>Financial Dashboard</h3>
+      <p>
+        Sistema de gestão financeira,
+        controle de entradas e saídas.
+      </p>
+      <code>Web Development</code>
+    </td>
+  </tr>
+</table>
 
-[LinkedIn](https://www.linkedin.com/in/joaovitorbsouza/)
+<br>
 
-Disponível para oportunidades de estágio e desenvolvimento júnior.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 / Atualmente</h3>
+      <p>
+        Aprimorando conhecimentos em desenvolvimento
+        Full Stack, arquitetura de software e UI/UX.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 / Além do código</h3>
+      <p>
+        Fórmula 1, futebol, games,
+        tecnologia e design.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>07 / Vamos trabalhar juntos?</h3>
+      <p>
+        Disponível para oportunidades de estágio
+        e desenvolvimento júnior.
+      </p>
+      <a href="https://www.linkedin.com/in/joaovitorbsouza/">
+        LinkedIn
+      </a>
+      ·
+      <a href="https://github.com/Joaovitorbs44">
+        GitHub
+      </a>
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
-<sub>© João Vitor Barbosa Souza · Design com propósito.</sub>
+<p align="center">
+  <sub>Designed by João Vitor · JVBS.Studio</sub>
+</p>
