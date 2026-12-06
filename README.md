@@ -1,44 +1,90 @@
 
+<!-- HEADER -->
+
 # João Vitor Barbosa Souza
 
-**Web Developer & UI/UX Design**
+`Web Developer` · `UI/UX Design` · `ADS @ UniFil`
 
-Acadêmico de Análise e Desenvolvimento de Sistemas na UniFil e criador da **JVBS.Studio**.
+Desenvolvimento de aplicações web e interfaces digitais com foco em
+usabilidade, desempenho e experiência do usuário.
 
-<br>
+---
 
-### Stack & Tools
+### 01 / About me
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/typescript/888888" height="24" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/react/888888" height="24" alt="React" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/tailwindcss/888888" height="24" alt="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/vite/888888" height="24" alt="Vite" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/php/888888" height="24" alt="PHP" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/mysql/888888" height="24" alt="MySQL" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/supabase/888888" height="24" alt="Supabase" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/figma/888888" height="24" alt="Figma" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/888888" height="24" alt="Git" />&nbsp;&nbsp;
+```typescript
+const developer = {
+  name: "João Vitor Barbosa Souza",
+  location: "Paraná, Brasil",
+  education: "Análise e Desenvolvimento de Sistemas",
+  university: "UniFil",
+  focus: ["Web Development", "UI/UX Design"],
+  studio: "JVBS.Studio",
+  available: true
+};
+```
+
+Acadêmico de Análise e Desenvolvimento de Sistemas, com foco em
+desenvolvimento web e criação de soluções digitais.
+
+Atualmente, desenvolvo projetos independentes através da JVBS.Studio,
+conciliando tecnologia, design e funcionalidade.
+
+### 02 / Tech stack
+
+**Front-end**
+
+<p>
+  <img src="https://cdn.simpleicons.org/html5" height="24" alt="HTML5" />&nbsp;
+  <img src="https://cdn.simpleicons.org/css" height="24" alt="CSS3" />&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" height="24" alt="JavaScript" />&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript" height="24" alt="TypeScript" />&nbsp;
+  <img src="https://cdn.simpleicons.org/react" height="24" alt="React" />&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss" height="24" alt="Tailwind CSS" />&nbsp;
+  <img src="https://cdn.simpleicons.org/vite" height="24" alt="Vite" />
+</p>
+
+**Back-end & Database**
+
+<p>
+  <img src="https://cdn.simpleicons.org/php" height="24" alt="PHP" />&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql" height="24" alt="MySQL" />&nbsp;
+  <img src="https://cdn.simpleicons.org/supabase" height="24" alt="Supabase" />
+</p>
+
+**Design & Tools**
+
+<p>
+  <img src="https://cdn.simpleicons.org/figma" height="24" alt="Figma" />&nbsp;
+  <img src="https://cdn.simpleicons.org/git" height="24" alt="Git" />&nbsp;
+  <img src="https://cdn.simpleicons.org/github/888888" height="24" alt="GitHub" />&nbsp;
   <img src="https://cdn.simpleicons.org/vercel/888888" height="24" alt="Vercel" />
 </p>
 
-<br>
+### 03 / Selected projects
 
-### Selected Projects
+| Project | Description |
+| :--- | :--- |
+| **JVBS.Studio** | Desenvolvimento web e experiências digitais. |
+| **IPAC** | Website institucional voltado à psicologia. |
+| **Service Management** | Gestão de ordens de serviço, estoque e ferramentas. |
+| **Financial Dashboard** | Gestão e acompanhamento financeiro. |
 
-**JVBS.Studio** Desenvolvimento web, design e experiências digitais.
-**IPAC** Website institucional voltado à psicologia.
-**Service Management** Sistema de gestão de ordens de serviço, estoque e ferramentas.
-**Financial Dashboard** Sistema de gestão e acompanhamento financeiro.
+### 04 / Currently
 
-<br>
+```text
+> Studying     Análise e Desenvolvimento de Sistemas
+> Building     Aplicações web e projetos independentes
+> Learning     Desenvolvimento Full Stack e UI/UX
+> Status       Open to work
+```
 
-### Connect
+### 05 / Connect
 
-[LinkedIn](https://www.linkedin.com/in/joaovitorbsouza/) · [GitHub](https://github.com/Joaovitorbs44)
+[LinkedIn](https://www.linkedin.com/in/joaovitorbsouza/)
 
 Disponível para oportunidades de estágio e desenvolvimento júnior.
 
 ---
 
-<sub>Design com propósito.</sub>
+<sub>© João Vitor Barbosa Souza · Design com propósito.</sub>
