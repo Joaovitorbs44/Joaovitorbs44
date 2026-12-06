@@ -3,12 +3,8 @@
 
 **Web Developer & UI/UX Design**
 
-Desenvolvimento de interfaces e aplicações web com foco em usabilidade, desempenho e experiência do usuário.
-
-Acadêmico de Análise e Desenvolvimento de Sistemas na UniFil e criador da **JVBS.Studio**.
-
+Desenvolvimento de interfaces e aplicações web com foco em usabilidade, desempenho e experiência do usuário. Acadêmico de Análise e Desenvolvimento de Sistemas na UniFil e criador da **JVBS.Studio**.
 <br>
-
 ### Stack & Tools
 
 <p align="left">
@@ -23,9 +19,7 @@ Acadêmico de Análise e Desenvolvimento de Sistemas na UniFil e criador da **JV
   <img src="https://cdn.simpleicons.org/git/888888" height="24" alt="Git" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/vercel/888888" height="24" alt="Vercel" />
 </p>
-
 <br>
-
 ### Selected Projects
 
 **JVBS.Studio**  
@@ -39,9 +33,7 @@ Sistema de gestão de ordens de serviço, estoque e ferramentas.
 
 **Financial Dashboard**  
 Sistema de gestão e acompanhamento financeiro.
-
 <br>
-
 ### Connect
 
 [LinkedIn](https://www.linkedin.com/in/joaovitorbsouza/) · [GitHub](https://github.com/Joaovitorbs44)
